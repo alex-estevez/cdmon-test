@@ -1,0 +1,20 @@
+
+
+
+Laravel + Docker – Technical Test (Preparation Guide)
+
+In this test, you’ll need to develop a small Laravel-based API, containerized using Docker.
+
+Time: 1 hour
+Topics: Laravel API development, Docker containers, authentication, database usage
+
+You won’t need to use a front-end, only the API layer.
+
+We recommend reviewing in advance:
+- How to create routes/controllers in Laravel for a REST API
+- How to protect endpoints using Sanctum or Passport
+- How to define a Dockerfile for PHP/Laravel
+- How to use docker-compose with MySQL or PostgreSQL
+- How to mount volumes for live code reloading
+
+You will receive the exact test instructions and starter Docker setup at the start of the test.
